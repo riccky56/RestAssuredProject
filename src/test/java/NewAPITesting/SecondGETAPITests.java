@@ -14,7 +14,9 @@ public class SecondGETAPITests {
 		  "name": "Leanne Graham",
 		  "username": "Bret",
 		  "email": "Sincere@april.biz",
-		  "address": { "street": "Kulas Light", "city": "Gwenborough" },
+		  "address": { "street": "Kulas Light",
+		               "city": "Gwenborough" },
+		   
 		  "company": { "name": "Romaguera-Crona" }
 		} ***/
 	

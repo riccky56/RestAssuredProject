@@ -1,21 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-10T00:26:59 IST" name="Default suite" finished-at="2026-12-10T00:27:02 IST" duration-ms="2989">
+  <suite started-at="2026-12-10T00:49:18 IST" name="Default suite" finished-at="2026-12-10T00:49:25 IST" duration-ms="6869">
     <groups>
     </groups>
-    <test started-at="2026-12-10T00:26:59 IST" name="Default test" finished-at="2026-12-10T00:27:02 IST" duration-ms="2989">
-      <class name="NewAPITesting.FirstGetTest">
-        <test-method signature="getPostAndInspectResponse()[pri:0, instance:NewAPITesting.FirstGetTest@47eaca72]" started-at="2026-12-10T00:26:59 IST" name="getPostAndInspectResponse" finished-at="2026-12-10T00:27:01 IST" duration-ms="2189" status="PASS">
+    <test started-at="2026-12-10T00:49:18 IST" name="Default test" finished-at="2026-12-10T00:49:25 IST" duration-ms="6869">
+      <class name="PostAPITest.WriteOperationsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:PostAPITest.WriteOperationsTest@6150c3ec]" started-at="2026-12-10T00:49:18 IST" name="setup" finished-at="2026-12-10T00:49:18 IST" duration-ms="357" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- getPostAndInspectResponse -->
-        <test-method signature="getPostShouldReturn200()[pri:0, instance:NewAPITesting.FirstGetTest@47eaca72]" started-at="2026-12-10T00:27:01 IST" name="getPostShouldReturn200" finished-at="2026-12-10T00:27:02 IST" duration-ms="758" status="PASS">
+        </test-method> <!-- setup -->
+        <test-method signature="createPostFromFile()[pri:0, instance:PostAPITest.WriteOperationsTest@6150c3ec]" started-at="2026-12-10T00:49:18 IST" name="createPostFromFile" finished-at="2026-12-10T00:49:20 IST" duration-ms="2089" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- getPostShouldReturn200 -->
-      </class> <!-- NewAPITesting.FirstGetTest -->
+        </test-method> <!-- createPostFromFile -->
+        <test-method signature="createPostWithJsonText()[pri:0, instance:PostAPITest.WriteOperationsTest@6150c3ec]" started-at="2026-12-10T00:49:20 IST" name="createPostWithJsonText" finished-at="2026-12-10T00:49:22 IST" duration-ms="1280" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createPostWithJsonText -->
+        <test-method signature="createPostWithMap()[pri:0, instance:PostAPITest.WriteOperationsTest@6150c3ec]" started-at="2026-12-10T00:49:22 IST" name="createPostWithMap" finished-at="2026-12-10T00:49:23 IST" duration-ms="797" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createPostWithMap -->
+        <test-method signature="deletePost()[pri:0, instance:PostAPITest.WriteOperationsTest@6150c3ec]" started-at="2026-12-10T00:49:23 IST" name="deletePost" finished-at="2026-12-10T00:49:23 IST" duration-ms="905" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deletePost -->
+        <test-method signature="updatePartOfPostWithPatch()[pri:0, instance:PostAPITest.WriteOperationsTest@6150c3ec]" started-at="2026-12-10T00:49:23 IST" name="updatePartOfPostWithPatch" finished-at="2026-12-10T00:49:24 IST" duration-ms="473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updatePartOfPostWithPatch -->
+        <test-method signature="updateWholePostWithPut()[pri:0, instance:PostAPITest.WriteOperationsTest@6150c3ec]" started-at="2026-12-10T00:49:24 IST" name="updateWholePostWithPut" finished-at="2026-12-10T00:49:25 IST" duration-ms="887" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateWholePostWithPut -->
+      </class> <!-- PostAPITest.WriteOperationsTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
